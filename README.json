@@ -203,7 +203,7 @@
                     "open_issues": 41,
                     "owner": "swisskyrepo",
                     "repo": "PayloadsAllTheThings",
-                    "stars": 83058,
+                    "stars": 83102,
                     "topics": [
                       "bounty",
                       "bugbounty",
@@ -297,10 +297,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-07-25T12:15:45Z",
-            "open_issues": 194,
+            "open_issues": 196,
             "owner": "enaqx",
             "repo": "awesome-pentest",
-            "stars": 27879,
+            "stars": 27885,
             "topics": [
               "awesome",
               "awesome-list"
@@ -402,7 +402,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:37:25.092Z",
+    "last_updated": "2026-12-01T08:39:47.154Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome OSCP resources",
